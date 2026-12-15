@@ -11,71 +11,33 @@
       --blue: #337ce5;
       --blue-dark: #1f5fbf;
       --blue-deep: #163f80;
-      --cloth-a: #337ce5;
-      --ink: #163f80;
-    }
-
-    * {
-      box-sizing: border-box;
     }
 
     body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: "Roboto", "Segoe UI", sans-serif;
-      color: var(--ink);
-      /* Blue gingham tablecloth */
-      background-color: var(--cloth-a);
-      background-image:
-        linear-gradient(90deg, rgba(255, 255, 255, 0.28) 50%, transparent 50%),
-        linear-gradient(rgba(255, 255, 255, 0.28) 50%, transparent 50%);
-      background-size: 56px 56px;
+      font-family: "Roboto", sans-serif;
     }
 
     .index-container {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 40px 16px 64px;
       display: flex;
       flex-direction: column;
+      padding: 32px 20%;
       align-items: center;
     }
 
-    /* Menu-board style header */
     .title-container {
       width: 100%;
-      max-width: 620px;
-      margin-bottom: 48px;
-      padding: 28px 24px 32px;
-      text-align: center;
-      background: #fff;
-      border: 4px solid var(--blue-deep);
-      border-radius: 18px;
-      box-shadow: rgba(22, 63, 128, 0.35) 0 12px 30px;
-    }
-
-    .title-container h1 {
-      margin: 0;
-      font-size: 2.8rem;
-      letter-spacing: 0.02em;
-      color: var(--blue-deep);
-    }
-
-    .title-container p {
-      margin: 8px 0 0;
-      font-size: 1.05rem;
-      font-weight: 500;
-      color: var(--blue-dark);
-      text-transform: uppercase;
-      letter-spacing: 0.18em;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 0 8px;
+      font-size: 2.5rem;
     }
 
     .cards-container {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 32px 24px;
-      justify-items: center;
+      display: flex;
+      gap: 60px;
+      flex-wrap: wrap;
+      justify-content: center;
     }
 
     /* Each link is a "place setting" on the table */
@@ -140,19 +102,12 @@
       border-radius: 10px;
       box-shadow: rgba(22, 63, 128, 0.25) 0 4px 10px;
     }
-
-    @media (max-width: 480px) {
-      .title-container h1 {
-        font-size: 2.1rem;
-      }
-    }
   </style>
 </head>
 <body>
   <div class="index-container">
     <div class="title-container">
       <h1>Mesitas Azules</h1>
-      <p>Pull up a chair</p>
     </div>
     <div id="cardsContainer" class="cards-container">
     </div>
